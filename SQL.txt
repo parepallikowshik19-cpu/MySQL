@@ -1,0 +1,110 @@
+SQL :
+	SQL :  Structured Query Language.
+	Is a standard language used to store, manage, and retrieve data from database. It is mainly used with relational databases.
+Why SQL is used :
+	SQL helped you to :
+	*Store data in tables.
+	*Retrieve specific data.
+	*Insert new data.
+	*Update exisiting data.
+	*Delete data.
+	*Control access to data.
+Data :
+	Any kind of information is known as data
+	To store data we need database.
+	To comunicate with database we need SQL.
+	To access the data there are three types of Quares :
+	1.Humans.
+	2.Applications(Apps).
+	3.Power base.
+What is database ?
+	A data base is an organized collection of data stored electronically.
+	Example :
+		Student records, bank details, employee information.
+	Between the data and SQL we have DBMS(Database Management System).
+	DBMS Manages /handles requests to database.
+	A Database management System(DBMS) is a software that allows user to create, store, manage, and retrieve data from a database easily and securily.
+	The whole process of data and DBMS is done in server.
+	The server is known as computer which hosts 24hrs.
+	We can host your own database or in cloud.
+	Server is a computer where the database is hosted.
+Database is two types :
+	1.SQL.
+	2.No SQL.
+	To communicate with the data base we need the SQL.
+	But to communicate with it. when the database is a SQL based database.
+	SQL based is a relational database.
+	If we store the data in the form of fields(coloums) or records(rows)
+	In No SQL we have maltiple types of keys
+	1.Key value
+	2.colum based
+		We have different types of colums. for each colum we have diffrent type of values
+	3.Graph 
+		The relation between their data.
+	4.Document based
+		The collection of different type of documents this type of collection is known as database.
+SQL DATABASE :
+	The SQL database are very structural.
+	We can host many datadases in a server
+	In each database we have multiple tables(Like rows and colums).
+	In database we can store the values.For these values we have different datatypes.
+	FOr numbers we have : int, decimal. for text we have : char, varchar.
+Types of SQL Commands :
+	1.DDL(Data Defenition language) :
+		*To create tables Or To remove Or Modifi the data we will use the DDl.
+	2.DQL(Data Query Language) :
+		* It will take the information from the database. When we need.
+	3.DML(Data Manipulation language) :
+		To insert the record or delete the record or to update the record we need the DML.
+	The difference between the DDL and DML is 
+		DDL is used to create the tables.
+		But the DML is used to change the information in the table.
+Installation of SQL in Laptop or in computer : 
+	Open the broswer.Search for SQL download . Open the first link .Scroll down you can find the download option.
+	click on download .After dowloading. open it Select the basic and install it .
+	After installation it will shoe you the some option to download.
+	Dont select them. At last u can find the install option click on on it.
+	After completing the instasllation. click on lanch option.
+	In it we can create your own datadase.
+	SO for it .At the top New Query .
+	After the type create database databassename;
+	SQL is not a case sensetive.
+	We can write the command in capital letters or in small letters.
+Strings :
+	If we know the actual size then the char is useful.
+	
+	In char and varchar we will store the ASCII values.
+	But in n varchar we will store the UNICODE.
+Tables :
+	Syntax for creating the table.
+	Use bdname                    ,                        Use Schoolbd
+	Datatype                      Description                     Example
+	INT(Or)int                    Wholenumbers                     1, 100, -5
+	FLOAT(or)float                Decimal numders                  12.5, 99.99
+	VARCHAR(or)varchar            Text upto n characters           'Hello', 'Amit'
+	CHAR(or)char                  Fixed-length string              'M', 'F'
+	DATA                          Only data                        '2025-12-31'
+	DATATIME                      Date+Time                        '2025-12-31 9:47'
+	BIT                           Boolen(0 or 1)                    0=false, 1=true
+	To insert the value the command we use is :
+	command = insert into tablename values().
+	To alter the table the command we use :
+	If we want to alter the table, coloum we use alter table or alter coloum.  :
+	command = alter table tablename
+			  add column name
+	What to change the databasename type :
+	command = alter table tablename
+			  alter column type name.
+	To rename the command we use :
+	exec sp_rename 'databasename' , 'databasename'
+	To remove the column the command is :
+	command = alter table tablename
+			  drop column columnname
+foeign key :
+	The same thing in the two tables.
+	Exam in table 1: 
+	We have Id, studentname, age, gender
+	In table 2:
+	We have Id, teachername, subjectname
+	So in the both tables we have Id common. So Id is the Forign key.
+	
